@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ukamilov33.github.io/tashkent-metro-stations/sitemap.xml
